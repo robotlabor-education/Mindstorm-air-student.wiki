@@ -1,8 +1,13 @@
 Labor tevékenység helyszíne:	_Széchenyi István Egyetem L3-4 Laboratorium_
+
 Labor vezetője:			_Hajdu Csaba_
+
 Labor tárgya: 			_LEGO robot építése és szoftver írása_
+
 Laborban dolgozott hallgatók: 	_Csabai Szabolcs, Dózsa Zsombor, Végh Attila_
+
 Csoport neve:	_Mindstorm-air-student_
+
 Felhasznált eszközök:		_LEGO Mindstorms 45544 EV3 alapkészlet; LEGO Mindstorms 45560 EV3 Oktatási kiegészítő csomag_
 
 ***
